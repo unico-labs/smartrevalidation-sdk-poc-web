@@ -1,0 +1,32 @@
+# dependencies
+node_modules
+.pnp
+.pnp.js
+
+# build
+dist
+build
+
+# lockfiles (a POC fixa a versão da SDK no package.json)
+package-lock.json
+
+# testing
+coverage
+
+# env (credenciais — nunca commitar; use .env.local.example como modelo)
+.env
+.env.*
+!.env.local.example
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# misc
+.DS_Store
+.idea
+.vscode/*
+!.vscode/extensions.json
+*.local
+*.zip
